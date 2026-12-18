@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0.0",
+  "coverage_note": "Common display refresh-rate values and selected device records. This is not a complete hardware compatibility database. Panel refresh rate is not the same as in-game FPS.",
+  "refresh_rate_options_hz": [
+    40,
+    50,
+    60,
+    72,
+    75,
+    80,
+    90,
+    100,
+    120,
+    144,
+    165,
+    180,
+    240
+  ],
+  "refresh_rate_groups": [
+    {
+      "id": "entry",
+      "min_hz": 40,
+      "max_hz": 60,
+      "label": "Entry / standard"
+    },
+    {
+      "id": "mid",
+      "min_hz": 61,
+      "max_hz": 90,
+      "label": "Mid-range"
+    },
+    {
+      "id": "high",
+      "min_hz": 91,
+      "max_hz": 120,
+      "label": "High refresh"
+    },
+    {
+      "id": "ultra",
+      "min_hz": 121,
+      "max_hz": 240,
+      "label": "Ultra high refresh"
+    }
+  ],
+  "device_refresh_rates": [
+    {
+      "device_id": "motorola-moto-g34-5g",
+      "brand": "Motorola",
+      "model": "Moto G34 5G",
+      "refresh_rate_hz": 120,
+      "source_status": "needs_verification"
+    },
+    {
+      "device_id": "xiaomi-redmi-9a",
+      "brand": "Xiaomi",
+      "model": "Redmi 9A",
+      "refresh_rate_hz": 60,
+      "source_status": "needs_verification"
+    },
+    {
+      "device_id": "apple-iphone-13-pro",
+      "brand": "Apple",
+      "model": "iPhone 13 Pro",
+      "refresh_rate_hz": 120,
+      "source_status": "needs_verification"
+    },
+    {
+      "device_id": "apple-iphone-15",
+      "brand": "Apple",
+      "model": "iPhone 15",
+      "refresh_rate_hz": 60,
+      "source_status": "needs_verification"
+    }
+  ],
+  "fps_options": [
+    30,
+    40,
+    45,
+    60,
+    90,
+    120
+  ],
+  "important_rules": [
+    "Do not assume a device supports every listed refresh rate.",
+    "Do not equate display refresh rate with supported in-game FPS.",
+    "Use null for unknown or unverified model-specific values.",
+    "Verify the exact regional model number and game FPS support before publishing a device-specific profile."
+  ]
+}

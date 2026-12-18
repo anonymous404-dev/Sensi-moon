@@ -1,0 +1,2407 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_type": "expandable_starter_catalog",
+  "last_reviewed": "2026-12-18",
+  "coverage_note": "Curated expandable starter catalog, not every device ever released. Model variants and regional specifications must be verified before publishing. Null means unknown or not yet verified.",
+  "device_fields": {
+    "id": "Unique lowercase identifier",
+    "brand": "Manufacturer",
+    "model": "Marketing model name",
+    "platform": "android or ios",
+    "release_year": "Integer or null",
+    "ram_gb": "Common RAM configuration(s), not necessarily every regional variant",
+    "refresh_rate_hz": "Verified panel refresh rate, or null when unknown",
+    "resolution": "Display resolution or null",
+    "gyro": "true, false, or null; varies by exact model/region where not verified",
+    "source_status": "curated or needs_verification"
+  },
+  "brands": [
+    {
+      "brand": "Samsung",
+      "platform": "android",
+      "models": [
+        {
+          "id": "samsung-galaxy-a05",
+          "model": "Galaxy A05",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            4,
+            6
+          ],
+          "refresh_rate_hz": 60,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-a05s",
+          "model": "Galaxy A05s",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            4,
+            6
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-a15-4g",
+          "model": "Galaxy A15 4G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            4,
+            6,
+            8
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-a15-5g",
+          "model": "Galaxy A15 5G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            4,
+            6,
+            8
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-a16-4g",
+          "model": "Galaxy A16 4G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            4,
+            6,
+            8
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-a16-5g",
+          "model": "Galaxy A16 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            4,
+            6,
+            8
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-a25-5g",
+          "model": "Galaxy A25 5G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            6,
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-a26-5g",
+          "model": "Galaxy A26 5G",
+          "platform": "android",
+          "release_year": 2025,
+          "ram_gb": [
+            6,
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-a34-5g",
+          "model": "Galaxy A34 5G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            6,
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-a35-5g",
+          "model": "Galaxy A35 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            6,
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-a36-5g",
+          "model": "Galaxy A36 5G",
+          "platform": "android",
+          "release_year": 2025,
+          "ram_gb": [
+            6,
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-a54-5g",
+          "model": "Galaxy A54 5G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            6,
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-a55-5g",
+          "model": "Galaxy A55 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-a56-5g",
+          "model": "Galaxy A56 5G",
+          "platform": "android",
+          "release_year": 2025,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-s21",
+          "model": "Galaxy S21",
+          "platform": "android",
+          "release_year": 2021,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-s21-fe",
+          "model": "Galaxy S21 FE",
+          "platform": "android",
+          "release_year": 2022,
+          "ram_gb": [
+            6,
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-s22",
+          "model": "Galaxy S22",
+          "platform": "android",
+          "release_year": 2022,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-s23",
+          "model": "Galaxy S23",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-s23-fe",
+          "model": "Galaxy S23 FE",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-s24",
+          "model": "Galaxy S24",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-s24-fe",
+          "model": "Galaxy S24 FE",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-s25",
+          "model": "Galaxy S25",
+          "platform": "android",
+          "release_year": 2025,
+          "ram_gb": [
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-m14-5g",
+          "model": "Galaxy M14 5G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            4,
+            6
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-m15-5g",
+          "model": "Galaxy M15 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            4,
+            6
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-m34-5g",
+          "model": "Galaxy M34 5G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            6,
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-m35-5g",
+          "model": "Galaxy M35 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            6,
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "samsung-galaxy-f15-5g",
+          "model": "Galaxy F15 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            4,
+            6
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        }
+      ]
+    },
+    {
+      "brand": "Xiaomi",
+      "platform": "android",
+      "models": [
+        {
+          "id": "xiaomi-redmi-9a",
+          "model": "Redmi 9A",
+          "platform": "android",
+          "release_year": 2020,
+          "ram_gb": [
+            2,
+            3,
+            4
+          ],
+          "refresh_rate_hz": 60,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "xiaomi-redmi-10a",
+          "model": "Redmi 10A",
+          "platform": "android",
+          "release_year": 2022,
+          "ram_gb": [
+            2,
+            3,
+            4
+          ],
+          "refresh_rate_hz": 60,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "xiaomi-redmi-12c",
+          "model": "Redmi 12C",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            3,
+            4,
+            6
+          ],
+          "refresh_rate_hz": 60,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "xiaomi-redmi-13c",
+          "model": "Redmi 13C",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            4,
+            6,
+            8
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "xiaomi-redmi-14c",
+          "model": "Redmi 14C",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            4,
+            6,
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "xiaomi-redmi-note-10",
+          "model": "Redmi Note 10",
+          "platform": "android",
+          "release_year": 2021,
+          "ram_gb": [
+            4,
+            6
+          ],
+          "refresh_rate_hz": 60,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "xiaomi-redmi-note-11",
+          "model": "Redmi Note 11",
+          "platform": "android",
+          "release_year": 2022,
+          "ram_gb": [
+            4,
+            6
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "xiaomi-redmi-note-12-4g",
+          "model": "Redmi Note 12 4G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            4,
+            6,
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "xiaomi-redmi-note-12-5g",
+          "model": "Redmi Note 12 5G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            4,
+            6,
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "xiaomi-redmi-note-13-4g",
+          "model": "Redmi Note 13 4G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            6,
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "xiaomi-redmi-note-13-5g",
+          "model": "Redmi Note 13 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            6,
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "xiaomi-redmi-note-14-5g",
+          "model": "Redmi Note 14 5G",
+          "platform": "android",
+          "release_year": 2025,
+          "ram_gb": [
+            6,
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "xiaomi-redmi-note-14-pro-5g",
+          "model": "Redmi Note 14 Pro 5G",
+          "platform": "android",
+          "release_year": 2025,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "xiaomi-redmi-note-14-pro-5g",
+          "model": "Redmi Note 14 Pro+ 5G",
+          "platform": "android",
+          "release_year": 2025,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "xiaomi-xiaomi-12",
+          "model": "Xiaomi 12",
+          "platform": "android",
+          "release_year": 2021,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "xiaomi-xiaomi-13",
+          "model": "Xiaomi 13",
+          "platform": "android",
+          "release_year": 2022,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "xiaomi-xiaomi-14",
+          "model": "Xiaomi 14",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            12,
+            16
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "xiaomi-xiaomi-15",
+          "model": "Xiaomi 15",
+          "platform": "android",
+          "release_year": 2025,
+          "ram_gb": [
+            12,
+            16
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "xiaomi-poco-c65",
+          "model": "POCO C65",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            6,
+            8
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "xiaomi-poco-m6-5g",
+          "model": "POCO M6 5G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            4,
+            6,
+            8
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "xiaomi-poco-x6-5g",
+          "model": "POCO X6 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "xiaomi-poco-x6-pro",
+          "model": "POCO X6 Pro",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8,
+            12,
+            16
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "xiaomi-poco-x7-pro",
+          "model": "POCO X7 Pro",
+          "platform": "android",
+          "release_year": 2025,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "xiaomi-poco-f6",
+          "model": "POCO F6",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "xiaomi-poco-f7",
+          "model": "POCO F7",
+          "platform": "android",
+          "release_year": 2025,
+          "ram_gb": [
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        }
+      ]
+    },
+    {
+      "brand": "Motorola",
+      "platform": "android",
+      "models": [
+        {
+          "id": "motorola-moto-g34-5g",
+          "model": "Moto G34 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            4,
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "motorola-moto-g04",
+          "model": "Moto G04",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            4,
+            8
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "motorola-moto-g24",
+          "model": "Moto G24",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            4,
+            8
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "motorola-moto-g24-power",
+          "model": "Moto G24 Power",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            4,
+            8
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "motorola-moto-g54-5g",
+          "model": "Moto G54 5G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "motorola-moto-g64-5g",
+          "model": "Moto G64 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "motorola-moto-g73-5g",
+          "model": "Moto G73 5G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "motorola-moto-g84-5g",
+          "model": "Moto G84 5G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "motorola-moto-g85-5g",
+          "model": "Moto G85 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "motorola-moto-g86-5g",
+          "model": "Moto G86 5G",
+          "platform": "android",
+          "release_year": 2025,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "motorola-edge-40-neo",
+          "model": "Edge 40 Neo",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 144,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "motorola-edge-50-fusion",
+          "model": "Edge 50 Fusion",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "motorola-edge-50-pro",
+          "model": "Edge 50 Pro",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 144,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "motorola-edge-50-ultra",
+          "model": "Edge 50 Ultra",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            12,
+            16
+          ],
+          "refresh_rate_hz": 144,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "motorola-edge-60-fusion",
+          "model": "Edge 60 Fusion",
+          "platform": "android",
+          "release_year": 2025,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        }
+      ]
+    },
+    {
+      "brand": "Realme",
+      "platform": "android",
+      "models": [
+        {
+          "id": "realme-c51",
+          "model": "C51",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            4,
+            6
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "realme-c53",
+          "model": "C53",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            4,
+            6,
+            8
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "realme-c55",
+          "model": "C55",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            6,
+            8
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "realme-c61",
+          "model": "C61",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            4,
+            6
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "realme-c63",
+          "model": "C63",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            6,
+            8
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "realme-c65-5g",
+          "model": "C65 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            4,
+            6
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "realme-narzo-60-5g",
+          "model": "Narzo 60 5G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "realme-narzo-70-pro-5g",
+          "model": "Narzo 70 Pro 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "realme-narzo-70x-5g",
+          "model": "Narzo 70x 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            4,
+            6,
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "realme-9-pro-5g",
+          "model": "9 Pro 5G",
+          "platform": "android",
+          "release_year": 2021,
+          "ram_gb": [
+            6,
+            8
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "realme-10-pro-5g",
+          "model": "10 Pro 5G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "realme-11-pro-5g",
+          "model": "11 Pro 5G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "realme-12-pro-5g",
+          "model": "12 Pro 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "realme-13-pro-5g",
+          "model": "13 Pro 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "realme-gt-6",
+          "model": "GT 6",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8,
+            12,
+            16
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "realme-gt-7-pro",
+          "model": "GT 7 Pro",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            12,
+            16
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        }
+      ]
+    },
+    {
+      "brand": "OnePlus",
+      "platform": "android",
+      "models": [
+        {
+          "id": "oneplus-nord-ce-3-lite-5g",
+          "model": "Nord CE 3 Lite 5G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "oneplus-nord-ce-4",
+          "model": "Nord CE 4",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "oneplus-nord-ce-4-lite-5g",
+          "model": "Nord CE 4 Lite 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "oneplus-nord-3-5g",
+          "model": "Nord 3 5G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            8,
+            16
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "oneplus-nord-4",
+          "model": "Nord 4",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8,
+            12,
+            16
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "oneplus-nord-5",
+          "model": "Nord 5",
+          "platform": "android",
+          "release_year": 2025,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 144,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "oneplus-oneplus-10-pro",
+          "model": "OnePlus 10 Pro",
+          "platform": "android",
+          "release_year": 2022,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "oneplus-oneplus-11",
+          "model": "OnePlus 11",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            8,
+            16
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "oneplus-oneplus-12",
+          "model": "OnePlus 12",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            12,
+            16,
+            24
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "oneplus-oneplus-13",
+          "model": "OnePlus 13",
+          "platform": "android",
+          "release_year": 2025,
+          "ram_gb": [
+            12,
+            16,
+            24
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        }
+      ]
+    },
+    {
+      "brand": "Vivo",
+      "platform": "android",
+      "models": [
+        {
+          "id": "vivo-y16",
+          "model": "Y16",
+          "platform": "android",
+          "release_year": 2022,
+          "ram_gb": [
+            3,
+            4
+          ],
+          "refresh_rate_hz": 60,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "vivo-y17s",
+          "model": "Y17s",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            4,
+            6
+          ],
+          "refresh_rate_hz": 60,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "vivo-y18",
+          "model": "Y18",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            4,
+            6
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "vivo-y28-5g",
+          "model": "Y28 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            4,
+            6,
+            8
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "vivo-t2-5g",
+          "model": "T2 5G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            6,
+            8
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "vivo-t3-5g",
+          "model": "T3 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "vivo-t3x-5g",
+          "model": "T3x 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            4,
+            6,
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "vivo-v27-5g",
+          "model": "V27 5G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "vivo-v29-5g",
+          "model": "V29 5G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "vivo-v30-5g",
+          "model": "V30 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "vivo-v40-5g",
+          "model": "V40 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "vivo-x100",
+          "model": "X100",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            12,
+            16
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        }
+      ]
+    },
+    {
+      "brand": "Oppo",
+      "platform": "android",
+      "models": [
+        {
+          "id": "oppo-a18",
+          "model": "A18",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            4,
+            6
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "oppo-a38",
+          "model": "A38",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            4,
+            6
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "oppo-a58-4g",
+          "model": "A58 4G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            6,
+            8
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "oppo-a3-pro-5g",
+          "model": "A3 Pro 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "oppo-a60",
+          "model": "A60",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "oppo-f23-5g",
+          "model": "F23 5G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "oppo-f25-pro-5g",
+          "model": "F25 Pro 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "oppo-f27-pro-5g",
+          "model": "F27 Pro+ 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "oppo-reno-10-5g",
+          "model": "Reno 10 5G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "oppo-reno-11-5g",
+          "model": "Reno 11 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "oppo-reno-12-5g",
+          "model": "Reno 12 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "oppo-find-x7",
+          "model": "Find X7",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            12,
+            16
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        }
+      ]
+    },
+    {
+      "brand": "iQOO",
+      "platform": "android",
+      "models": [
+        {
+          "id": "iqoo-z7-5g",
+          "model": "Z7 5G",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            6,
+            8
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "iqoo-z9-5g",
+          "model": "Z9 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "iqoo-z9x-5g",
+          "model": "Z9x 5G",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            4,
+            6,
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "iqoo-z10-5g",
+          "model": "Z10 5G",
+          "platform": "android",
+          "release_year": 2025,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "iqoo-neo-7",
+          "model": "Neo 7",
+          "platform": "android",
+          "release_year": 2022,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "iqoo-neo-9-pro",
+          "model": "Neo 9 Pro",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8,
+            12
+          ],
+          "refresh_rate_hz": 144,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "iqoo-12",
+          "model": "12",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            12,
+            16
+          ],
+          "refresh_rate_hz": 144,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "iqoo-13",
+          "model": "13",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            12,
+            16
+          ],
+          "refresh_rate_hz": 144,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        }
+      ]
+    },
+    {
+      "brand": "Google",
+      "platform": "android",
+      "models": [
+        {
+          "id": "google-pixel-6",
+          "model": "Pixel 6",
+          "platform": "android",
+          "release_year": 2021,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "google-pixel-6-pro",
+          "model": "Pixel 6 Pro",
+          "platform": "android",
+          "release_year": 2021,
+          "ram_gb": [
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "google-pixel-7",
+          "model": "Pixel 7",
+          "platform": "android",
+          "release_year": 2022,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 90,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "google-pixel-7-pro",
+          "model": "Pixel 7 Pro",
+          "platform": "android",
+          "release_year": 2022,
+          "ram_gb": [
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "google-pixel-8",
+          "model": "Pixel 8",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "google-pixel-8-pro",
+          "model": "Pixel 8 Pro",
+          "platform": "android",
+          "release_year": 2023,
+          "ram_gb": [
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "google-pixel-8a",
+          "model": "Pixel 8a",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "google-pixel-9",
+          "model": "Pixel 9",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "google-pixel-9-pro",
+          "model": "Pixel 9 Pro",
+          "platform": "android",
+          "release_year": 2024,
+          "ram_gb": [
+            16
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "google-pixel-9a",
+          "model": "Pixel 9a",
+          "platform": "android",
+          "release_year": 2025,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        }
+      ]
+    },
+    {
+      "brand": "Apple",
+      "platform": "ios",
+      "models": [
+        {
+          "id": "apple-iphone-11",
+          "model": "iPhone 11",
+          "platform": "ios",
+          "release_year": 2019,
+          "ram_gb": [
+            4
+          ],
+          "refresh_rate_hz": 60,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "apple-iphone-12",
+          "model": "iPhone 12",
+          "platform": "ios",
+          "release_year": 2020,
+          "ram_gb": [
+            4
+          ],
+          "refresh_rate_hz": 60,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "apple-iphone-13",
+          "model": "iPhone 13",
+          "platform": "ios",
+          "release_year": 2021,
+          "ram_gb": [
+            4
+          ],
+          "refresh_rate_hz": 60,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "apple-iphone-13-pro",
+          "model": "iPhone 13 Pro",
+          "platform": "ios",
+          "release_year": 2021,
+          "ram_gb": [
+            6
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "apple-iphone-14",
+          "model": "iPhone 14",
+          "platform": "ios",
+          "release_year": 2022,
+          "ram_gb": [
+            6
+          ],
+          "refresh_rate_hz": 60,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "apple-iphone-14-pro",
+          "model": "iPhone 14 Pro",
+          "platform": "ios",
+          "release_year": 2022,
+          "ram_gb": [
+            6
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "apple-iphone-15",
+          "model": "iPhone 15",
+          "platform": "ios",
+          "release_year": 2023,
+          "ram_gb": [
+            6
+          ],
+          "refresh_rate_hz": 60,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "apple-iphone-15-pro",
+          "model": "iPhone 15 Pro",
+          "platform": "ios",
+          "release_year": 2023,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "apple-iphone-16",
+          "model": "iPhone 16",
+          "platform": "ios",
+          "release_year": 2024,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 60,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "apple-iphone-16-pro",
+          "model": "iPhone 16 Pro",
+          "platform": "ios",
+          "release_year": 2024,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "apple-iphone-17",
+          "model": "iPhone 17",
+          "platform": "ios",
+          "release_year": 2025,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "apple-iphone-17-pro",
+          "model": "iPhone 17 Pro",
+          "platform": "ios",
+          "release_year": 2025,
+          "ram_gb": [
+            12
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "apple-iphone-se-2nd-generation",
+          "model": "iPhone SE (2nd generation)",
+          "platform": "ios",
+          "release_year": 2020,
+          "ram_gb": [
+            3
+          ],
+          "refresh_rate_hz": 60,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "apple-iphone-se-3rd-generation",
+          "model": "iPhone SE (3rd generation)",
+          "platform": "ios",
+          "release_year": 2022,
+          "ram_gb": [
+            4
+          ],
+          "refresh_rate_hz": 60,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "apple-ipad-9th-generation",
+          "model": "iPad (9th generation)",
+          "platform": "ios",
+          "release_year": 2021,
+          "ram_gb": [
+            3
+          ],
+          "refresh_rate_hz": 60,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "apple-ipad-10th-generation",
+          "model": "iPad (10th generation)",
+          "platform": "ios",
+          "release_year": 2022,
+          "ram_gb": [
+            4
+          ],
+          "refresh_rate_hz": 60,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "apple-ipad-mini-6th-generation",
+          "model": "iPad mini (6th generation)",
+          "platform": "ios",
+          "release_year": 2021,
+          "ram_gb": [
+            4
+          ],
+          "refresh_rate_hz": 60,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "apple-ipad-mini-7th-generation",
+          "model": "iPad mini (7th generation)",
+          "platform": "ios",
+          "release_year": 2024,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 60,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "apple-ipad-air-11-inch-m2",
+          "model": "iPad Air 11-inch (M2)",
+          "platform": "ios",
+          "release_year": 2024,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 60,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "apple-ipad-air-13-inch-m2",
+          "model": "iPad Air 13-inch (M2)",
+          "platform": "ios",
+          "release_year": 2024,
+          "ram_gb": [
+            8
+          ],
+          "refresh_rate_hz": 60,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "apple-ipad-pro-11-inch-m4",
+          "model": "iPad Pro 11-inch (M4)",
+          "platform": "ios",
+          "release_year": 2024,
+          "ram_gb": [
+            8,
+            16
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        },
+        {
+          "id": "apple-ipad-pro-13-inch-m4",
+          "model": "iPad Pro 13-inch (M4)",
+          "platform": "ios",
+          "release_year": 2024,
+          "ram_gb": [
+            8,
+            16
+          ],
+          "refresh_rate_hz": 120,
+          "resolution": null,
+          "gyro": null,
+          "source_status": "needs_verification",
+          "notes": "Confirm exact regional variant before using for a sensitivity recommendation."
+        }
+      ]
+    }
+  ]
+}
